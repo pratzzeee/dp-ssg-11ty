@@ -1,0 +1,100 @@
+ <!-- <header>
+    <p> My Data Portfolio</p>
+    <nav>
+       <a href = "/"> Home </a>
+       <a href = "/about"> About </a>
+       <a href = "/contact"> Contact </a>
+    </nav>
+</header>
+ 
+ <footer> 
+    <p> &copy: My Website. All rights reserved. </p>
+</footer> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prathyush Maniyam | Data Portfolio</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <!-- <header>
+    <p> My Data Portfolio</p>
+    <nav>
+       <a href = "/"> Home </a>
+       <a href = "/about"> About </a>
+       <a href = "/contact"> Contact </a>
+    </nav>
+</header>
+  <!-- Hero Section -->
+  <header>
+    <h1>Prathyush Maniyam</h1>
+    <p>Data Portfolio | Machine Learning | Analytics</p>
+  </header>
+  
+  <!-- Projects Section -->
+  <div class="container">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <!-- Project Card -->
+      <div class="project-card">
+        <img src="project1.png" alt="Project 1">
+        <div class="card-content">
+          <h3>Sales Forecasting</h3>
+          <p>Predicted sales using regression and time-series models.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="project2.png" alt="Project 2">
+        <div class="card-content">
+          <h3>Customer Segmentation</h3>
+          <p>Clustering analysis on customer data to improve marketing strategies.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chart Section -->
+    <h2>Interactive Charts</h2>
+    <div class="chart-container">
+      <canvas id="salesChart"></canvas>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer> 
+    <p> &copy: My Website. All rights reserved. </p>
+</footer>
+  <footer>
+    &copy; 2025 Prathyush Maniyam | <a href="https://github.com/pratzzeee" target="_blank">GitHub</a>
+  </footer>
+
+  <!-- Chart.js Script -->
+  <script>
+    const ctx = document.getElementById('salesChart').getContext('2d');
+    new Chart(ctx, {
+      type: 'bar',
+      data: {
+        labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May'],
+        datasets: [{
+          label: 'Sales',
+          data: [30, 50, 70, 60, 90],
+          backgroundColor: 'rgba(37, 117, 252, 0.7)',
+          borderColor: 'rgba(37, 117, 252, 1)',
+          borderWidth: 1
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { display: true },
+          title: { display: true, text: 'Monthly Sales Overview' }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
